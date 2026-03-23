@@ -1,0 +1,261 @@
+*{
+margin:0; /* elimina márgenes por defecto del navegador */
+padding:0; /* elimina rellenos por defecto */
+box-sizing:border-box; /* hace que el padding y border no agranden el tamaño total */
+}
+
+body{
+font-size:16px; /* tamaño base del texto */
+background:#F1F5F9; /* color de fondo de la página */
+}
+
+
+/* HEADER */
+
+.header{
+background:#0F172A; /* color de fondo del header */
+display:flex; /* activa flexbox para alinear elementos */
+justify-content:space-between; /* separa logo, menú y botón */
+align-items:center; /* centra verticalmente */
+padding:5px 10%; /* espacio interno arriba/abajo y a los lados */
+}
+
+.logo img{
+height:70px; /* altura del logo */
+border-radius:10px; /* bordes redondeados */
+transition:0.3s; /* animación suave */
+}
+
+.logo img:hover{
+transform:scale(1.2); /* agranda el logo al pasar el mouse */
+}
+
+.nav{
+list-style:none; /* quita los puntitos de la lista */
+}
+
+.nav li{
+display:inline-block; /* pone los items en línea */
+padding:0 20px; /* espacio entre items */
+}
+
+.nav li:hover{
+transform:scale(1.1); /* agranda al pasar el mouse */
+}
+
+.nav a{
+color:#e2f1f8; /* color del texto */
+text-decoration:none; /* quita subrayado */
+font-weight:700; /* texto en negrita */
+}
+
+.nav a:hover{
+color:#ffbc0e;
+background:#e2f1f8;
+border-radius:50px;
+padding:2px 10px;
+}
+
+.btn button{
+font-weight:700; /* texto en negrita */
+color:white; /* color del texto */
+padding:9px 35px; /* tamaño del botón */
+background:#EF4444; /* color del botón */
+border:none; /* sin borde */
+border-radius:50px; /* bordes redondeados */
+cursor:pointer; /* cambia el cursor */
+transition:0.3s; /* animación */
+}
+
+.header .carro{
+    background-color: #EF4444 ;
+    padding: 10px;
+    border-radius: 25px;
+}
+
+.header .compras {
+    height: 20px;
+    
+    
+}
+
+.carro a{
+    text-decoration: none;
+    color: black;
+}
+
+
+.btn button:hover{
+background:#DC2626; /* color al pasar mouse */
+transform:scale(1.1); /* agranda el botón */
+}
+
+
+/* MAIN TIENDA */
+
+.tienda{
+display:grid; /* activa grid */
+grid-template-columns:220px 1fr; /* sidebar 220px y resto flexible */
+gap:20px; /* espacio entre columnas */
+padding:20px; /* espacio interno */
+max-width:1200px; /* ancho máximo */
+margin:0 auto; /* centra la página */
+}
+
+
+/* SIDEBAR */
+
+.sidebar h3{
+margin-bottom:20px; /* espacio debajo del título */
+display:flex; /* activa flex */
+justify-content:center; /* centra horizontal */
+transition:0.5s; /* animación */
+}
+
+.sidebar h3:hover{
+transform:scale(1.1); /* agranda el título */
+}
+
+.izquierda{
+display:flex; /* activa flex */
+justify-content:center; /* centra contenido */
+}
+
+
+/* CATEGORIAS */
+
+.categorias{
+list-style:none; /* quita puntos */
+display:flex; /* activa flex */
+flex-direction:column; /* pone en columna */
+align-items:center; /* centra horizontal */
+}
+
+.categorias li{
+margin-bottom:8px; /* espacio entre items */
+cursor:pointer; /* cursor tipo mano */
+background:white; /* fondo blanco */
+padding:8px 15px; /* espacio interno */
+border-radius:20px; /* bordes redondeados */
+transition:0.3s; /* animación */
+text-align:center; /* centra texto */
+}
+
+.categorias li:hover{
+transform:scale(1.1); /* agranda al pasar mouse */
+}
+
+
+/* PRODUCTOS */
+
+.titulo-categoria{
+    margin:10px 0;
+    font-size:22px;
+    color:#0F172A;
+    border-left:5px solid #EF4444;
+    padding-left:10px;
+}
+
+.productos{
+display:grid; /* activa grid */
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); /* columnas automáticas */
+gap:20px; /* espacio entre productos */
+}
+
+
+/* TARJETA PRODUCTO */
+
+.producto{
+text-align:center; /* centra texto */
+border:1px solid #e5e7eb; /* borde gris */
+padding:10px; /* espacio interno */
+border-radius:8px; /* bordes redondeados */
+background:white; /* fondo blanco */
+transition:0.3s; /* animación */
+min-height:300px; /* altura mínima */
+overflow:hidden; /* oculta contenido que sobresale */
+}
+
+.producto:hover{
+transform:scale(1.05); /* agranda tarjeta */
+box-shadow:0 5px 15px rgba(0,0,0,0.2); /* sombra */
+}
+
+.producto img{
+width:100%; /* ocupa todo el ancho */
+height:150px; /* altura fija */
+object-fit:contain; /* mantiene proporción sin recortar */
+}
+
+.producto p{
+font-size:14px; /* tamaño del texto */
+margin:10px 0; /* espacio arriba y abajo */
+}
+
+.producto span{
+font-weight:bold; /* negrita */
+color:#EF4444; /* color rojo (precio) */
+}
+
+.link-producto{
+text-decoration:none; /* sin subrayado */
+color:inherit; /* hereda color del padre */
+}
+
+
+/* CONTENEDOR PRODUCTOS */
+
+.contenedor-productos{
+display:flex; /* activa flex */
+flex-direction:column; /* en columna */
+gap:20px; /* espacio entre secciones */
+}
+
+.footer{
+background:#0F172A;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:20px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width:768px){
+
+.header{
+flex-direction:column; /* pone elementos en columna */
+gap:10px; /* espacio entre ellos */
+}
+
+.nav{
+flex-direction:column; /* menú vertical */
+align-items:center; /* centrado */
+}
+
+.nav li{
+display:block; /* ocupa toda la línea */
+padding:5px; /* espacio interno */
+}
+
+.tienda{
+grid-template-columns:1fr; /* una sola columna */
+}
+
+.categorias{
+display:grid; /* usa grid */
+grid-template-columns:repeat(2,1fr); /* 2 columnas */
+gap:10px; /* espacio */
+}
+
+.sidebar{
+order:2; /* manda abajo */
+}
+
+.contenedor-productos{
+order:1; /* manda arriba */
+}
+
+}
+

@@ -1,0 +1,225 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-size:16px;
+background:#F1F5F9;
+
+}
+
+
+/* HEADER */
+
+.header{
+background:#0F172A;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:5px 10%;
+}
+
+.logo img{
+height:70px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.logo img:hover{
+transform:scale(1.2);
+}
+
+.nav{
+list-style:none;
+}
+
+.nav li{
+display:inline-block;
+padding:0 20px;
+}
+
+.nav li:hover{
+transform:scale(1.1);
+}
+
+.nav a{
+color:#e2f1f8;
+text-decoration:none;
+font-weight:700;
+}
+
+.nav a:hover{
+color:#ffbc0e;
+background:#e2f1f8;
+border-radius:50px;
+padding:2px 10px;
+}
+
+.btn button{
+font-weight:700;
+color:white;
+padding:9px 35px;
+background:#EF4444;
+border:none;
+border-radius:50px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn button:hover{
+background:#DC2626;
+color:#ffbc0e;
+transform:scale(1.1);
+}
+
+/* MAIN TIENDA */
+
+.tienda{
+display:grid;
+grid-template-columns:220px 1fr;
+gap:20px;
+padding:20px;
+max-width:1200px;
+margin:0 auto;
+}
+
+/* SIDEBAR */
+
+.sidebar h3{
+margin-bottom:20px; /* espacio debajo del título */
+display:flex; /* activa flex */
+justify-content:center; /* centra horizontal */
+transition:0.5s; /* animación */
+}
+
+.sidebar h3:hover{
+transform:scale(1.1); /* agranda el título */
+}
+
+.izquierda{
+display:flex; /* activa flex */
+justify-content:center; /* centra contenido */
+}
+/* CATEGORIAS */
+
+.categorias{
+list-style:none; /* quita puntos */
+display:flex; /* activa flex */
+flex-direction:column; /* pone en columna */
+align-items:center; /* centra horizontal */
+}
+
+.categorias li{
+margin-bottom:8px; /* espacio entre items */
+cursor:pointer; /* cursor tipo mano */
+background:white; /* fondo blanco */
+padding:8px 15px; /* espacio interno */
+border-radius:20px; /* bordes redondeados */
+transition:0.3s; /* animación */
+text-align:center; /* centra texto */
+}
+
+.categorias li:hover{
+transform:scale(1.1); /* agranda al pasar mouse */
+}
+
+/* PRODUCTOS */
+
+.productos{
+display:grid; /* activa grid */
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); /* columnas automáticas */
+gap:20px; /* espacio entre productos */
+}
+
+
+/* TARJETA PRODUCTO */
+
+.producto{
+text-align:center; /* centra texto */
+border:1px solid #e5e7eb; /* borde gris */
+padding:10px; /* espacio interno */
+border-radius:8px; /* bordes redondeados */
+background:white; /* fondo blanco */
+transition:0.3s; /* animación */
+min-height:300px; /* altura mínima */
+overflow:hidden; /* oculta contenido que sobresale */
+}
+
+.producto:hover{
+transform:scale(1.05); /* agranda tarjeta */
+box-shadow:0 5px 15px rgba(0,0,0,0.2); /* sombra */
+}
+
+.producto img{
+width:100%; /* ocupa todo el ancho */
+height:150px; /* altura fija */
+object-fit:contain; /* mantiene proporción sin recortar */
+}
+
+.producto p{
+font-size:14px; /* tamaño del texto */
+margin:10px 0; /* espacio arriba y abajo */
+}
+
+.producto span{
+font-weight:bold; /* negrita */
+color:#EF4444; /* color rojo (precio) */
+}
+
+.link-producto{
+text-decoration:none; /* sin subrayado */
+color:inherit; /* hereda color del padre */
+}
+
+
+/* CONTENEDOR PRODUCTOS */
+
+.contenedor-productos{
+display:flex; /* activa flex */
+flex-direction:column; /* en columna */
+gap:20px; /* espacio entre secciones */
+}
+
+/* RESPONSIVE */
+
+/* RESPONSIVE */
+
+@media (max-width:768px){
+
+.header{
+flex-direction:column; /* pone elementos en columna */
+gap:10px; /* espacio entre ellos */
+}
+
+.nav{
+flex-direction:column; /* menú vertical */
+align-items:center; /* centrado */
+}
+
+.nav li{
+display:block; /* ocupa toda la línea */
+padding:5px; /* espacio interno */
+}
+
+.tienda{
+grid-template-columns:1fr; /* una sola columna */
+}
+
+.categorias{
+display:grid; /* usa grid */
+grid-template-columns:repeat(2,1fr); /* 2 columnas */
+gap:10px; /* espacio */
+}
+
+.sidebar{
+order:2; /* manda abajo */
+}
+
+.contenedor-productos{
+order:1; /* manda arriba */
+}
+
+}
+
